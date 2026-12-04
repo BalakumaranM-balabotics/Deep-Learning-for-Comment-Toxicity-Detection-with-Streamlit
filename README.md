@@ -17,58 +17,58 @@ Help moderators improve online community safety.
 
 
 🚀 **Business Use Cases**
-Social Media Platforms
-Online Forums
-Content Moderation Services
-Brand Safety
-Educational Platforms
-News Websites
+-->Social Media Platforms
+-->Online Forums
+-->Content Moderation Services
+-->Brand Safety
+-->Educational Platforms
+-->News Websites
 
 
 🛠 **Technologies Used**
-Python
-TensorFlow / Keras
-Deep Learning
-Natural Language Processing (NLP)
-Pandas
-NumPy
-Scikit-learn
-Streamlit
-Matplotlib
+-->Python
+-->TensorFlow / Keras
+-->Deep Learning
+-->Natural Language Processing (NLP)
+-->Pandas
+-->NumPy
+-->Scikit-learn
+-->Streamlit
+-->Matplotlib
 
 
 📊 **Dataset**
-The dataset contains user-generated comments labeled as: TOXIC   SEVERE TOXIC   OBSCENCE   THREAT   INSULT   IDENTITY HATE 
+The dataset contains user-generated comments labeled as: -->TOXIC   -->SEVERE TOXIC   -->OBSCENCE   -->THREAT   -->INSULT   -->IDENTITY HATE 
 
 🔍 **Data Preprocessing**
-Lowercase conversion
-Remove punctuation
-Remove stopwords
-Tokenization
-Padding sequences
-Text vectorization
+-->Lowercase conversion
+-->Remove punctuation
+-->Remove stopwords
+-->Tokenization
+-->Padding sequences
+-->Text vectorization
 
 
 🧠 **Deep Learning Model**
-Model Architecture:
-Embedding Layer
-LSTM
-Dense Layer
-Dropout
-Output Layer (Sigmoid)
+-->Model Architecture:
+-->Embedding Layer
+-->LSTM
+-->Dense Layer
+-->Dropout
+-->Output Layer (Sigmoid)
 
 
 **Loss Function:**
-Binary Crossentropy
+-->Binary Crossentropy
 
 **Optimizer:**
-Adam
+-->Adam
 
 **Evaluation Metrics:**
-Accuracy
-Precision
-Recall
-F1 Score
+-->Accuracy
+-->Precision
+-->Recall
+-->F1 Score
 
 
 🌐 **Streamlit Features**
